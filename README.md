@@ -1,6 +1,8 @@
 ## 🎵 三宅元貴のプロフィール
 
 GitHubではGoogle Geminiを使い、日本語のモーラを数え、チェックする歌詞生成スクリプト（Pythonスクリプト）を開発しています。
+
+- [日本語歌詞生成スクリプト（モーラ[音]の数を数えながら）](https://github.com/miyakegenki/Generate-Japanese-lyrics-while-counting-mora)
   
 トルコ古典音楽・近世邦楽・ガムラン音楽・人工知能・医学・福祉などに興味があります。(同じ名前の方との混同にご注意下さい。私は、トルコ古典音楽に興味があるGenki Miyakeです)
 
